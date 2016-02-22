@@ -19,7 +19,7 @@ The Meta-Data Upload Tool accepts the following extended **query parameters** fo
 
 ### Examples:
 * [Dataset in Meta-Data Upload Tool](http://switchon.cismet.de/open-data-registration-snapshot/index.html#?name=OPeNDAP%20TEST%20DATASET&link=http:%2F%2Fdl-ng003.xtr.deltares.nl%2Fthredds%2Fcatalog%2Fthredds%2Fnetcdftest%2Fcatalog.html&function=information&format=text%2Fhtml&servicetype=OPeNDAP&serviceurl=http:%2F%2Fdl-ng003.xtr.deltares.nl%2Fthredds%2FdodsC%2Fthredds%2Fnetcdftest%2Fscanfish_turbidity.nc.html)
-([Dataset in BYOD](http://switchon.cismet.de/sip-snapshot/#/resource/11973))
++ [Dataset in BYOD](http://switchon.cismet.de/sip-snapshot/#/resource/11973)
 
 
 # Data Upload Tool API
