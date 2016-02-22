@@ -7,7 +7,7 @@ The Meta-Data Upload Tool accepts the following general **query parameters** for
 * **function**: function of the link, optional, default: *download*
  * *download*: direct download, e.g. link points to a zip file
  * *information*: link provides information on downloadable data, e.g. directory listing of multiple files
-* **format**: content type of the file (e.g. application/zip), optional, default: *application/octet-stream (unknown or multiple formats)
+* **format**: content type of the file (e.g. application/zip), optional, default: *application/octet-stream* (unknown or multiple formats)
 
 The Meta-Data Upload Tool accepts the following extended **query parameters** for datasets that are available through an additional web service:
 
