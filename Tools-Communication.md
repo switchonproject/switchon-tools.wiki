@@ -20,4 +20,8 @@ The Meta-Data Upload Tool accepts the following extended **query parameters** fo
 ### Example:
 [http://switchon.cismet.de/open-data-registration-snapshot/index.html#?name=OPeNDAP%20TEST%20DATASET&link=http:%2F%2Fdl-ng003.xtr.deltares.nl%2Fthredds%2Fcatalog%2Fthredds%2Fnetcdftest%2Fcatalog.html&function=information&format=text%2Fhtml&servicetype=OPeNDAP&serviceurl=http:%2F%2Fdl-ng003.xtr.deltares.nl%2Fthredds%2FdodsC%2Fthredds%2Fnetcdftest%2Fscanfish_turbidity.nc.html](http://switchon.cismet.de/open-data-registration-snapshot/index.html#?name=OPeNDAP%20TEST%20DATASET&link=http:%2F%2Fdl-ng003.xtr.deltares.nl%2Fthredds%2Fcatalog%2Fthredds%2Fnetcdftest%2Fcatalog.html&function=information&format=text%2Fhtml&servicetype=OPeNDAP&serviceurl=http:%2F%2Fdl-ng003.xtr.deltares.nl%2Fthredds%2FdodsC%2Fthredds%2Fnetcdftest%2Fscanfish_turbidity.nc.html)
 
+
 # Data Upload Tool API
+The Data Upload Tool accepts the following general **query parameters** for datasets:
+
+* **datasetname**: name of the dataset, mandatory
