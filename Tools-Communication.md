@@ -1,6 +1,8 @@
-# Meta-Data Upload Tool API
+# ~~Meta-Data Upload Tool API~~
 
-The Meta-Data Upload Tool accepts the following general **query parameters** for datasets:
+**Deprecated**. Please visit https://github.com/switchonproject/sip-html5-resource-registration/wiki
+
+~~The Meta-Data Upload Tool accepts the following general **query parameters** for datasets:~~
 
 * **name**: name of the dataset, mandatory
 * **link**: link to the data, mandatory
